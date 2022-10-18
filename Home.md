@@ -1,1 +1,7 @@
-Welcome to the notes wiki!
+# Seja bem vindo à minha pagina de anotações pessoais.
+
+Utilizo este espaço para registrar conteúdos, que eu possa querer consultar futuramente.
+
+São anotações de pesquisas que eu faço e reescrevo de uma forma que eu vá entender de forma simples.
+
+**Boa leitura! :)**
