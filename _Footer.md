@@ -2,7 +2,8 @@
 
 <html>
 <head>
-<meta charset-utf8>
+<meta charset="utf8"/>
+<title>footer</titel>
 </head>
 <body>
 
