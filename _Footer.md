@@ -5,12 +5,9 @@
 <meta charset="utf8"/>
 </head>
 <body>
-<div class="footer"></div>
+<div class="footer">
+<buttom>footer</buttom>
+</div>
 </body>
 </html>
 
-@charset"utf-8";
-
-.footer {
-
-}
