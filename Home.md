@@ -1,4 +1,4 @@
-# Seja bem vindo à minha pagina de anotações pessoais.
+# Seja bem vindo à minha página de anotações pessoais.
 
 Utilizo este espaço para registrar conteúdos, que eu possa querer consultar futuramente.
 
