@@ -6,7 +6,7 @@
 </head>
 <body>
 <div class="footer">
-<buttom>footer</buttom>
+
 </div>
 </body>
 </html>
