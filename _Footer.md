@@ -3,7 +3,7 @@
 <html>
 <head>
 <meta charset="utf8"/>
-<title>footer</titel>
+<title>footer</title>
 </head>
 <body>
 
