@@ -39,3 +39,8 @@ Comando Tail
 O comando tail mostra as 10 ultimas linhas do arquivo, podendo ser alterado o numero de linhas com o subcomando -n: tail -n 5 nome_do_aquivo.php
 O comando tail pode ser muito útil pra acompanhar logs em tempo real, por exemplo: tail -f /var/log/apache2/error.log
 O subcomando -f faz com que o log de erro seja atualizado em tempo real no terminal.
+__________________________
+Comando Head
+------------------
+Este comando é o oposto do tail, ele mostra as 10 primeiras linhas de um arquivo, por padrão. Pode-se alterar o numero de linhas com o subcomando -n.
+head -n 3 nome_do_arquivo.php
