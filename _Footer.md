@@ -5,6 +5,6 @@
 <meta charset="utf8"/>
 </head>
 <body>
-<div></div>
+<div class="footer"></div>
 </body>
 </html>
